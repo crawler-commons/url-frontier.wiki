@@ -8,4 +8,4 @@ Here are a few examples:
 5. If you have spare time and hardware, benchmark it or look for bugs.
 6. For the more advanced devs looking for a challenge, look at the current implementation of the [service](https://github.com/crawler-commons/url-frontier/tree/master/service) and see if you can make things better, possibly using a different backend.
 
-Regardless of how you think you might be able to contribute, feel free to get [in touch]((https://github.com/crawler-commons/url-frontier/discussions).
+Regardless of how you think you might be able to contribute, feel free to get [in touch](https://github.com/crawler-commons/url-frontier/discussions).
