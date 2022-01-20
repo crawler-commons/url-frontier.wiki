@@ -1,5 +1,8 @@
 # Roadmap URLFrontier 2.0
 
+This work is funded by the NGI0 Discovery fund, see description on [the NLNet website.](https://nlnet.nl/project/URL-Frontier-2/)
+
+
 The objective is to turn what is currently a working piece of software into an enterprise-grade solution. The improvements will mainly concern the service implementation and will be along the following dimensions:
 * **Monitoring and Reporting (M&R)**: improve the useability of the system by adding configurable logging and metrics reporting
 * ​**Discovery and Clustering (D&C)**: Further improve the performance of the service for very large volumes of data by adding efficient parallelisation across multiple nodes
