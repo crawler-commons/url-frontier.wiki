@@ -1,4 +1,3 @@
-# Roadmap URLFrontier 2
 
 This work is funded by the NGI0 Discovery fund, see description on [the NLNet website.](https://nlnet.nl/project/URL-Frontier-2/)
 
