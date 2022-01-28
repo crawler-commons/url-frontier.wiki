@@ -1,11 +1,13 @@
 # Java
 
-* https://github.com/yasserg/crawler4j
+* ~~[BUbiNG](https://github.com/LAW-Unimi/BUbiNG)~~ authors not interested in getting involved + project not actively maintained
+
+* [crawler4j](https://github.com/yasserg/crawler4j)
 
 # GO
 
-* https://github.com/gocolly/colly
+* [gocolly](https://github.com/gocolly/colly)
 
 # Python
 
-* https://scrapy.org/
+* [Scrapy](https://scrapy.org/)
