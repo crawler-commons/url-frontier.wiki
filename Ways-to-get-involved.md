@@ -7,6 +7,8 @@ Here are a few examples:
 4. The documentation is something that can always be improved.
 5. Experienced in web crawlers? Great! What about having a go at integrating URLFrontier with your favourite crawler? For instance, take Scrapy and make it talk to URLFrontier.
 6. If you have spare time and hardware, benchmark it or look for bugs.
-7. For the more advanced devs looking for a challenge, look at the current implementation of the [service](https://github.com/crawler-commons/url-frontier/tree/master/service) and see if you can make things better, possibly using a different backend.
+7. For the more advanced devs looking for a challenge, look at the current implementation of the [service](https://github.com/crawler-commons/url-frontier/tree/master/service) and see if you can make things better, possibly using a different back-end.
+8. Unused servers in your organisation? We'd be happy to use them!
+9. Financial support is always appreciated and allows us to work on new features.  
 
 Regardless of how you think you might be able to contribute, feel free to get [in touch](https://github.com/crawler-commons/url-frontier/discussions).
